@@ -293,6 +293,6 @@ export default function App() {
       </section>
     </main>
     {notice&&<div className="toast"><Check size={16}/>{notice}</div>}
-    <footer className="app-footer"><span>MOTOTRIP <b>v0.6.4</b></span><span>Данные хранятся в этом браузере · <a href="https://www.openstreetmap.org/fixthemap" target="_blank" rel="noreferrer">Сообщить об ошибке карты</a></span></footer>
+    <footer className="app-footer"><span>MOTOTRIP <b>v0.6.6</b></span><span>Данные хранятся в этом браузере · <a href="https://www.openstreetmap.org/fixthemap" target="_blank" rel="noreferrer">Сообщить об ошибке карты</a></span></footer>
   </div>
 }
